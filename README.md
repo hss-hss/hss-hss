@@ -16,8 +16,12 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🔭 Atualmente trabalhando em **barbershop-accessible-booking**
-- 🌱 Estudando **React e React Native**
+- Sou Desenvolvedor Front-end e Mobile, residente em São Paulo - SP. Meu objetivo é construir aplicações web e mobile completas, unindo interfaces modernas e código limpo.   
+- Atuo de ponta a ponta no desenvolvimento de software, desde a criação de experiências fluidas para o usuário até a integração com serviços e bancos de dados, sempre buscando entregar soluções escaláveis e de alto impacto.   
+- Estou aberto a novas oportunidades e desafios onde eu possa contribuir com minha base técnica em desenvolvimento web e mobile.
+
+-  Atualmente trabalhando em **barbershop-accessible-booking**
+-  Estudando **React e React Native**
 
 ## 🛠️ Tecnologias
 
