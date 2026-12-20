@@ -56,7 +56,7 @@
   <a href="https://github.com/hss-hss/Projeto-S.I.G.A">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=hss-hss&repo=Projeto-S.I.G.A&theme=tokyonight&hide_border=true" alt="Projeto 1" />
   </a>
-  <a href="https://github.com/SEU-USUARIO/barbershop-accessible-booking">
+  <a href="https://github.com/hss-hss/barbershop-accessible-booking">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=hss-hss&repo=barbershop-accessible-booking&theme=tokyonight&hide_border=true" alt="Projeto 2" />
   </a>
 </div>
